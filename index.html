@@ -651,7 +651,6 @@ function mostrar(p){
   var mes=partes[0].charAt(0).toUpperCase()+partes[0].slice(1);
   b+='<tr><td>'+mes+'</td><td>'+(v>0?'<span class="tag ok">contribuiu</span>':'<span class="tag no">sem registro</span>')+'</td><td>'+(v>0?R(v):'—')+'</td></tr>';
  });
- b+='<tr class="next-payment"><td>Dezembro</td><td><span class="tag next">Próximo pagamento</span></td><td>—</td></tr>';
  $('perfilBody').innerHTML=b;
  perfil.scrollIntoView({behavior:'smooth',block:'start'});
 }
